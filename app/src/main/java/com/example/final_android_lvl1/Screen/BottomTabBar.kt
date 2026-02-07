@@ -13,9 +13,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.shadow
@@ -100,60 +97,3 @@ data class TabItem(
     val icon: Int,
     val route: String,
 )
-
-
-/*
-@Composable
-fun BottomTabBar(navController: NavController) {
-
-    var selectedTab by remember { mutableStateOf(0) }
-
-    val tabIcons = listOf(
-        R.drawable.baseline_home_filled_24,
-        R.drawable.baseline_search_24,
-        R.drawable.outline_person_24
-    )
-
-    val destinations = listOf(
-        "main",
-        "search",
-        "profile"
-    )
-
-    Box(
-        modifier = Modifier
-            .fillMaxWidth()
-            .height(65.dp)
-            .shadow(elevation = 16.dp, shape = RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp))
-    ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(65.dp)
-                .background(Color.White)
-                .padding(horizontal = 90.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            tabIcons.forEachIndexed { index, icon ->
-                val isSelected = selectedTab == index
-
-                Image(
-                    modifier = Modifier
-                        .size(30.dp)
-                        .clickable {
-                            selectedTab = index
-                            navController.navigate(destinations[index])
-                        },
-                    painter = painterResource(id = icon),
-                    contentDescription = "Tab ${index + 1}",
-                    colorFilter = if (isSelected) {
-                        ColorFilter.tint(Color.Blue)
-                    } else {
-                        ColorFilter.tint(Color.Gray)
-                    }
-                )
-            }
-        }
-    }
-}*/

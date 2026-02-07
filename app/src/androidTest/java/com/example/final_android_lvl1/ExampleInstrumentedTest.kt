@@ -1,7 +1,11 @@
 package com.example.final_android_lvl1
 
+import androidx.navigation.testing.TestNavHostController
+import androidx.test.core.app.ApplicationProvider
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.example.final_android_lvl1.Screen.BottomTabBar
+import org.hamcrest.core.StringContains.containsString
 
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -22,3 +26,4 @@ class ExampleInstrumentedTest {
         assertEquals("com.example.final_android_lvl1", appContext.packageName)
     }
 }
+
